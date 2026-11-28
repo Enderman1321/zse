@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "visualsy",
+  "version": "${version}",
+  "name": "Visualsy",
+  "description": "Mod wizualny: szklane menu, HUD, Target HUD, zoom, trail, chain hat, kręcące się kreski i noże zamiast mieczy.",
+  "authors": ["Visualsy"],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    { "config": "visualsy.mixins.json", "environment": "client" }
+  ],
+  "entrypoints": {
+    "client": ["pl.visualsy.VisualsyClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
